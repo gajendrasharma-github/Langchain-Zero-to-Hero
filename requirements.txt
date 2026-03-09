@@ -1,0 +1,26 @@
+# Core LangChain
+langchain==0.3.7
+langchain-core==0.3.21
+langchain-community==0.3.7
+langchain-text-splitters==0.3.2
+
+# Provider: OpenAI (default)
+langchain-openai==0.2.9
+openai==1.57.0
+
+# Provider: Google Gemini (uncomment to use; comment out the two OpenAI lines above)
+# langchain-google-genai==2.0.7
+
+# Vector store
+faiss-cpu==1.9.0
+
+# Utilities
+tiktoken==0.8.0
+python-dotenv==1.0.1
+pypdf==5.1.0
+pydantic==2.10.0
+matplotlib==3.9.0
+
+# Evaluation (module 10)
+ragas==0.1.21
+datasets==2.21.0
